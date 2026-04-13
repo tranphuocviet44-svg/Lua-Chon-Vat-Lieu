@@ -1,0 +1,55 @@
+
+// Using Gemini 2.5 Flash Image for fast editing and generation
+export const GEMINI_MODEL_IMAGE = 'gemini-2.5-flash-image';
+export const GEMINI_MODEL_TEXT = 'gemini-2.5-flash';
+
+export const MATERIAL_TYPES = [
+  { id: 'wood', label: 'Gỗ' },
+  { id: 'natural_wood', label: 'Gỗ tự nhiên' },
+  { id: 'industrial_wood', label: 'Gỗ công nghiệp' },
+  { id: 'brick', label: 'Gạch' },
+  { id: 'stone', label: 'Đá' },
+  { id: 'marble', label: 'Đá Marble (Cẩm thạch)' },
+  { id: 'granite', label: 'Đá Granite (Hoa cương)' },
+  { id: 'concrete', label: 'Bê tông' },
+  { id: 'paint', label: 'Sơn (Màu sơn)' },
+  { id: 'plaster', label: 'Thạch cao' },
+  { id: 'glass', label: 'Kính' },
+  { id: 'mirror', label: 'Gương' },
+  { id: 'metal', label: 'Kim loại' },
+  { id: 'steel', label: 'Thép không gỉ (Inox)' },
+  { id: 'gold', label: 'Mạ vàng/Đồng' },
+  { id: 'fabric', label: 'Vải' },
+  { id: 'velvet', label: 'Vải nhung' },
+  { id: 'leather', label: 'Da' },
+  { id: 'rattan', label: 'Mây tre đan' },
+  { id: 'floor_tile', label: 'Gạch men/Gốm' },
+  { id: 'plastic', label: 'Nhựa' },
+  { id: 'other', label: 'Khác (Nhập tay)' },
+];
+
+export const LOCATION_TYPES = [
+  { id: 'floor', label: 'Sàn' },
+  { id: 'wall', label: 'Tường' },
+  { id: 'ceiling', label: 'Trần' },
+  { id: 'cabinet', label: 'Tủ' },
+  { id: 'kitchen_cabinet', label: 'Tủ bếp' },
+  { id: 'wardrobe', label: 'Tủ quần áo' },
+  { id: 'tv_shelf', label: 'Kệ Tivi' },
+  { id: 'tv_cabinet', label: 'Tủ Tivi' },
+  { id: 'shelf', label: 'Kệ trang trí' },
+  { id: 'counter', label: 'Quầy' },
+  { id: 'bar', label: 'Quầy Bar' },
+  { id: 'island', label: 'Đảo bếp' },
+  { id: 'partition', label: 'Vách ngăn' },
+  { id: 'bed', label: 'Giường' },
+  { id: 'headboard', label: 'Đầu giường' },
+  { id: 'sofa', label: 'Sofa/Ghế' },
+  { id: 'table', label: 'Bàn' },
+  { id: 'door', label: 'Cửa đi' },
+  { id: 'window_frame', label: 'Khung cửa sổ' },
+  { id: 'curtain', label: 'Rèm cửa' },
+  { id: 'all', label: 'Toàn bộ không gian' },
+  { id: 'custom', label: 'Tự chọn vùng (Vẽ tay)' },
+  { id: 'other', label: 'Khác (Nhập tay)' },
+];
